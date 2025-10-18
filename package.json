@@ -2,7 +2,7 @@
   "type": "module",
   "name": "beamables",
   "description": "Plugin Architecture For Signals",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "main": "index.js",
   "module": "index.js",
   "scripts": {
