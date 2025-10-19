@@ -25,9 +25,11 @@
     "url": "https://github.com/sponsors/catpea"
   },
   "dependencies": {
-    "aestus": "^1.0.3"
+    "aestus": "^1.0.3",
+    "dirge": "^1.0.5"
   },
   "localDependencies": {
-    "../aestus/": "^1.0.3"
+    "../aestus/": "^1.0.3",
+    "../dirge": "^1.0.5"
   }
 }
